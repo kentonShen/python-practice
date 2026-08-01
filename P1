@@ -1,0 +1,20 @@
+a=int(input('請輸入學籍'))
+if a==1: #確認值是否相等使用雙等號
+    b=int(input('請輸入成績'))
+    if 100>=b>=60:
+        print('pass')
+    elif 60>b>=0:
+        print('fail')
+    else:
+        print('score error')
+elif a==2:
+    c=int(input('請輸入成績'))
+    if 100>=c>=70:
+        print('pass')
+    elif 70>c>=0:
+        print('fail')
+    else:
+        print('score error')
+else:
+    print('role error')
+    
