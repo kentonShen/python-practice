@@ -1,0 +1,7 @@
+import random #導入random的模組
+a=random.randint(1,5) #產生一個隨機數
+b=int(input('Guess'))
+if a==b:
+    print('Yes')
+else:
+    print('no')
