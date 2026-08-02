@@ -1,0 +1,6 @@
+psw=input()
+while psw!='aa112233': #密碼不正確時 重跑迴圈
+    print("wrong")
+    psw=input()
+else:
+    print('yes')
